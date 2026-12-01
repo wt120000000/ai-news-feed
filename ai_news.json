@@ -1,124 +1,60 @@
 [
     {
-        "id": "07be29547dc8c6000de81112f0567c56",
-        "title": "Why AI isn't fixing software developer burnout",
-        "description": "For years, software development has been associated with long nights, complex integrations, and the relentless pressure to deploy faster. When artificial intelligence AI...",
-        "content": "GUEST OPINION: For years, software development has been associated with long nights, complex integrations, and the relentless pressure to deploy faster. When artificial intelligence (AI) entered the mainstream, many assumed it would finally ease the ... [6782 chars]",
-        "url": "https://itwire.com/guest-articles/guest-opinion/why-ai-isnt-fixing-software-developer-burnout",
-        "image": "https://media.itwire.com/2026/11/30/why-ai-isnt-fixing-software-developer-burnout-6ab7810b4370.webp",
-        "publishedAt": "2026-11-30T02:39:36Z",
+        "id": "5a32b204b4ddd867d2f15968304635db",
+        "title": "AI helps spot unsuspected cancers in the lungs on routine chest X-rays",
+        "description": "An artificial intelligence (AI) system that reviews chest X-rays taken for other medical reasons helped doctors identify 209 previously undiagnosed pulmonary malignancies (cancers in the lungs) across 41 hospitals in Czechia, Hungary, Poland and Romania, according to a large real-world study presented at the ESMO AI & Digital Oncology Congress 2026.",
+        "content": "An artificial intelligence (AI) system that reviews chest X-rays taken for other medical reasons helped doctors identify 209 previously undiagnosed pulmonary malignancies (cancers in the lungs) across 41 hospitals in Czechia, Hungary, Poland and Roma... [4366 chars]",
+        "url": "https://medicalxpress.com/news/2026-11-ai-unsuspected-cancers-lungs-routine.html",
+        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/chest-x-ray.jpg",
+        "publishedAt": "2026-11-30T17:20:01Z",
         "lang": "en",
         "source": {
-            "id": "10cbfb3760cfcdeb78c733c527f0e814",
-            "name": "iTWire",
-            "url": "https://itwire.com",
-            "country": "au"
+            "id": "0a4c92a1a91d0994627a96e134064d69",
+            "name": "Medical Xpress",
+            "url": "https://medicalxpress.com",
+            "country": "gb"
         }
     },
     {
-        "id": "e48ddc742d98127a2de8b2b53ca4ac20",
-        "title": "AI boom replicating a dot-com bubble? Trump advisor Kevin Hassett dismisses concerns, says firms ‘printing money’",
-        "description": "As concerns grow over whether the artificial intelligence boom could turn into another dot-com bubble, Trump's economic advisor Kevin Hassett has offered a different assessment. He believes today's AI companies are in a fundamentally stronger position than internet firms in the 1990s.",
-        "content": "The race to develop rapidly evolving artificial intelligence (AI) technology is intensifying between the United States and China, with US President Donald Trump previously urging domestic companies to continue developing the technology to maintain Wa... [3608 chars]",
-        "url": "https://www.livemint.com/ai/artificial-intelligence/ai-boom-replicating-a-dot-com-bubble-trump-advisor-kevin-hassett-dismisses-concerns-says-firms-printing-money-11796005348418.html",
-        "image": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/Kevin_Hassett_AI_boom_1796005615133_q2RW_1796005615254_pYI1_19bea83a-0338-4be1-a6ca-a0d7141f2349_v22b.jpg",
-        "publishedAt": "2026-11-30T02:33:13Z",
+        "id": "01865f43a3737bc7d64a224e9ae6ef9f",
+        "title": "Energy minister makes case for Canada-U.S. co-operation in Washington",
+        "description": "WASHINGTON — Energy Minister Tim Hodgson says Canada and the United States are stronger together but China is seeking more Canadian energy to fuel its push to win the global artificial intelligence race.",
+        "content": "WASHINGTON — Energy Minister Tim Hodgson says Canada and the United States are stronger together but China is seeking more Canadian energy to fuel its push to win the global artificial intelligence race.\nSpeaking at the Brookings Institution in Washi... [790 chars]",
+        "url": "https://www.baytoday.ca/national-news/energy-minister-makes-case-for-canada-us-co-operation-in-washington-13074215",
+        "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/983037222d3cc6e7ac002dbced18a60fb514a0510cc71a02f9d9bc406d7c2b23.jpg;w=1200;h=800;mode=crop",
+        "publishedAt": "2026-11-30T17:18:57Z",
         "lang": "en",
         "source": {
-            "id": "3bd4bd306c42647825fa42989624c036",
-            "name": "Livemint",
-            "url": "https://www.livemint.com",
-            "country": "in"
+            "id": "cadb39a62eb53fe1fd1524fc363c0a5f",
+            "name": "BayToday",
+            "url": "https://www.baytoday.ca",
+            "country": "ca"
         }
     },
     {
-        "id": "e61299e3661c58d4d2632b6de9e8152f",
-        "title": "AI Redraws Global Business Map, Transforms How Multinational Companies Enter Foreign Markets & Manage Operations, Finds IIM Indore Study",
-        "description": "A study co-authored by IIM Indore professor Ankit Surana reveals how artificial intelligence is transforming international business, market expansion and corporate governance. Analysing 155 research articles published between 1987 and 2025, researchers highlighted AI’s operational benefits alongside challenges involving algorithmic bias, cultural differences and sustainability.",
-        "content": "Indore (Madhya Pradesh): Artificial Intelligence (AI) is transforming the way multinational companies enter foreign markets, manage cross-border operations and navigate cultural and regulatory differences, according to a comprehensive research study ... [2540 chars]",
-        "url": "https://www.freepressjournal.in/indore/ai-redraws-global-business-map-transforms-how-multinational-companies-enter-foreign-markets-manage-operations-finds-iim-indore-study",
-        "image": "https://media.assettype.com/freepressjournal/2026-11-29/413dy3z1/r4o9wT9BzHTQ3PECROn8hZvaShnnEDVVTaV3w9lg9T2PQmbuUmtIR4299k3h0KKnxhw6f-wurvdHoG9YmTuW5Qu3C9lqnXr37cHEou3G3jUmKlO2L9YfmRdwZ8kMS4pKdxOMyAZ-bkCPI9EFVCEyLbO1UbWri-iibNMLicU8iQXoihA5XRzYrUP2P1tPnJT.jpg",
-        "publishedAt": "2026-11-30T02:30:00Z",
+        "id": "7d4cd5dfa1227e62e373bdd5e6db3810",
+        "title": "Energy minister makes case for Canada-U.S. co-operation in Washington",
+        "description": "WASHINGTON — Energy Minister Tim Hodgson says Canada and the United States are stronger together but China is seeking more Canadian energy to fuel its push to win the global artificial intelligence race.",
+        "content": "WASHINGTON — Energy Minister Tim Hodgson says Canada and the United States are stronger together but China is seeking more Canadian energy to fuel its push to win the global artificial intelligence race.\nSpeaking at the Brookings Institution in Washi... [790 chars]",
+        "url": "https://www.sootoday.com/national-news/energy-minister-makes-case-for-canada-us-co-operation-in-washington-13074215",
+        "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/983037222d3cc6e7ac002dbced18a60fb514a0510cc71a02f9d9bc406d7c2b23.jpg;w=1200;h=800;mode=crop",
+        "publishedAt": "2026-11-30T17:18:57Z",
         "lang": "en",
         "source": {
-            "id": "7eeaf9a839918543cc708f2d331c3be4",
-            "name": "Free Press Journal",
-            "url": "https://www.freepressjournal.in",
-            "country": "in"
+            "id": "0ce70f407e0fa82ddaeeb29243aa8210",
+            "name": "SooToday",
+            "url": "https://www.sootoday.com",
+            "country": "ca"
         }
     },
     {
-        "id": "580551574bf7d8500b59902e6a62354c",
-        "title": "Consensus Returns to Hong Kong in 2027 With an Expanded Focus on AI and Digital Assets",
-        "description": "HONG KONG, Nov. 29, 2026 (GLOBE NEWSWIRE) -- Consensus, the world’s longest-running digital assets conference by CoinDesk, has announced its return of its Asia edition to Hong Kong on 1 to 3 February 2027, featuring an expanded focus on artificial intelligence (AI), tokenization, and emerging technologies. This 2027 event will be the first of three editions to be held in the city through 2029, following a strategic partnership between CoinDesk and the Hong Kong Tourism Board.",
-        "content": "HONG KONG, Nov. 29, 2026 (GLOBE NEWSWIRE) -- Consensus, the world’s longest-running digital assets conference by CoinDesk, has announced its return of its Asia edition to Hong Kong on 1 to 3 February 2027, featuring an expanded focus on artificial in... [9188 chars]",
-        "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/consensus-returns-to-hong-kong-in-2027-with-an-expanded-focus-on-ai-and-digital-assets/2479731",
-        "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329083.jpg",
-        "publishedAt": "2026-11-30T02:15:46Z",
-        "lang": "en",
-        "source": {
-            "id": "7c666ee953f873d3057b310220f510df",
-            "name": "The Manila Times",
-            "url": "https://www.manilatimes.net",
-            "country": "ph"
-        }
-    },
-    {
-        "id": "81064f0a8860f7631eeac56ff3207bc8",
-        "title": "Jeff Bezos explains why he co-founded Prometheus, a new AI company for the physical world",
-        "description": "Amazon founder Jeff Bezos recently opened up about why he decided to step in and co-found Prometheus, a new artificial intelligence (AI) company built for",
-        "content": "Amazon founder Jeff Bezos recently opened up about why he decided to step in and co-found Prometheus, a new artificial intelligence (AI) company built for the physical world. Bezos described the experience as pure “Nirvana”, explaining that his invol... [2402 chars]",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-explains-why-he-co-founded-prometheus-a-new-ai-company-for-the-physical-world/articleshow/136279322.cms",
-        "image": "https://static.toiimg.com/thumb/msid-136279345,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-11-30T02:11:00Z",
-        "lang": "en",
-        "source": {
-            "id": "9a9a0fb79c70bbf499d39baca94921ae",
-            "name": "Times of India",
-            "url": "https://timesofindia.indiatimes.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "737cba59ac56ac8da4a40f52fa137671",
-        "title": "'We Have To Protect...': Trump Praises Jensen Huang Ahead Of Testimony, Compares Nvidia CEO To Babe Ruth",
-        "description": "According to Trump, America's lead in artificial intelligence is approximately 10 years, was largely because of Nvidia's technological advancements.",
-        "content": "US President Donald Trump has defended Nvidia CEO Jensen Huang ahead of his upcoming congressional testimony, comparing the technology executive to baseball legend Babe Ruth, suggesting the importance of protecting American innovators.\nSpeaking to re... [1906 chars]",
-        "url": "https://www.ndtvprofit.com/world/we-have-to-protect-trump-praises-jensen-huang-ahead-of-testimony-compares-nvidia-ceo-to-babe-ruth-12394310",
-        "image": "https://c.ndtvimg.com/2026-11/hu3om2i9p_jensen-huang-trump_625x300_30_November_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-11-30T01:45:53Z",
-        "lang": "en",
-        "source": {
-            "id": "73aabc646bff1356a46223f250cc6b52",
-            "name": "NDTV Profit",
-            "url": "https://www.ndtvprofit.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "a08a4919a93b23ec9b4c79e0d931f1f8",
-        "title": "Hong Kong's Bear Turn Leaves Mega Stock Listings Under Water",
-        "description": "It's a similar pattern for large follow-on offerings that technology companies brought to the market as they sound to raise funds to keep pace in the artificial intelligence buildout.",
-        "content": "A long slump in Hong Kong shares is casting a shadow over the city's biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.\nEight of the city's ten first-time share sales exceeding $1 billion thi... [3379 chars]",
-        "url": "https://www.ndtvprofit.com/markets/hong-kongs-bear-turn-leaves-mega-stock-listings-under-water-12394355",
-        "image": "https://c.ndtvimg.com/2026-11/4rde51d0p_hong-kong-exchange-bbg_625x300_30_November_26.jpeg?im=FaceCrop,algorithm=dnn,width=1600,height=900",
-        "publishedAt": "2026-11-30T01:39:27Z",
-        "lang": "en",
-        "source": {
-            "id": "73aabc646bff1356a46223f250cc6b52",
-            "name": "NDTV Profit",
-            "url": "https://www.ndtvprofit.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "c7189142b7c0780c63e5c726f8c9aba3",
-        "title": "Australian shares lift on rebounding risk sentiment",
-        "description": "Miners, banks and technology stocks are leading the ASX higher, buoyed by resurgent confidence in the artificial intelligence trade and China's economy.",
-        "content": "Australian shares have started the week on the front foot, as easing concerns around artificial intelligence support broader risk sentiment, including metals prices and recently neglected mining stocks.\nThe S&P/ASX200 rose 101.5 points by midday on M... [2662 chars]",
-        "url": "https://www.perthnow.com.au/news/business/australian-shares-lift-on-rebounding-risk-sentiment-c-23230139",
-        "image": "https://images.perthnow.com.au/publication/C-23230139/843bc2b1e5b89706039c640a4eb0f3bac454305f-16x9-x0y0w1280h720.jpg?imwidth=1200",
-        "publishedAt": "2026-11-30T01:34:53Z",
+        "id": "7903ecd17e2eed4a02b43a1b063e4dac",
+        "title": "UK PM warns AI could outpace control after cyberattack",
+        "description": "UK Prime Minister Andy Burnham warns the development of artificial intelligence could outpace human control, saying AI tools likely aided a recent cyberattack.",
+        "content": "UK Prime Minister Andy Burnham has warned artificial intelligence capabilities could advance faster than humans' ability to control them while confirming a recent cyberattack was \"enabled using AI tools\".\nCiting a letter from the United Kingdom's AI ... [1868 chars]",
+        "url": "https://www.perthnow.com.au/news/crime/uk-pm-warns-ai-could-outpace-control-after-cyberattack-c-23233790",
+        "image": "https://images.perthnow.com.au/publication/C-23233790/b9aef2cb26c1bdea9806a1efb89cf8ce5e31b138-16x9-x0y0w1280h720.jpg?imwidth=1200",
+        "publishedAt": "2026-11-30T17:18:15Z",
         "lang": "en",
         "source": {
             "id": "7f6e8514e9d8f8376aaa9a7229861518",
@@ -128,35 +64,99 @@
         }
     },
     {
-        "id": "cc73ba0d7e600cbadc3d53d061dac896",
-        "title": "'Without Jensen, It Wouldn't Be the Same...': Trump Praises Nvidia CEO, Rules Out China Getting Blackwell Chips",
-        "description": "The remarks come ahead of Huang's scheduled testimony before the US Senate Banking Committee on December 3, where he is expected to face questions about his alleged relationship with a suspected Chinese spy and US export controls on advanced artificial intelligence (AI) chips.",
-        "content": "Washington, DC: US President Donald Trump has praised Nvidia CEO Jensen Huang, comparing his importance to the company to that of legendary baseball player Babe Ruth for the New York Yankees, while ruling out China getting access to Nvidia's advanced... [3423 chars]",
-        "url": "https://www.republicworld.com/world-news/without-jensen-it-wouldn-t-be-the-same-trump-praises-nvidia-ceo-rules-out-china-getting-blackwell-chips-2026-11-30-142169",
-        "image": "https://img.republicworld.com/all_images/2026/11/ani-20261130012030-1796002295919-file_16_9-1796002317462.webp",
-        "publishedAt": "2026-11-30T01:32:00Z",
+        "id": "65104b977f3e8bc24218de4e760fb959",
+        "title": "UK PM warns AI could outpace control after cyberattack",
+        "description": "UK Prime Minister Andy Burnham warns the development of artificial intelligence could outpace human control, saying AI tools...",
+        "content": "Prime Minister Andy Burnham says AI technology must be kept out of the hands of \"bad actors\". Photo: AP PHOTO\nUK Prime Minister Andy Burnham has warned artificial intelligence‌ capabilities could advance faster than humans' ability to control them wh... [4089 chars]",
+        "url": "https://www.canberratimes.com.au/story/9400957/uk-pm-warns-ai-could-outpace-control-after-cyberattack/",
+        "image": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/651a4165-ce86-4a65-8ea3-23440aa3c1c3.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+        "publishedAt": "2026-11-30T17:17:30Z",
         "lang": "en",
         "source": {
-            "id": "e479ce8332aab31d8bac6ba9584cedbb",
-            "name": "Republic World",
-            "url": "https://www.republicworld.com",
-            "country": "in"
+            "id": "92021aca7322dc2b29226023c35d9a4a",
+            "name": "The Canberra Times",
+            "url": "https://www.canberratimes.com.au",
+            "country": "au"
         }
     },
     {
-        "id": "2b6b3e43312eb6ce7e73edd6c4d92487",
-        "title": "Why 2027 will be the year businesses demand more from travel and expense management",
-        "description": "Australian and New Zealand businesses will face growing pressure to control costs while investing in growth in 2027, as artificial intelligence AI, changing employee...",
-        "content": "GUEST OPINION: Australian and New Zealand businesses will face growing pressure to control costs while investing in growth in 2027, as artificial intelligence (AI), changing employee expectations, and emerging financial risks reshape travel and expen... [5527 chars]",
-        "url": "https://itwire.com/guest-articles/guest-opinion/why-2027-will-be-the-year-businesses-demand-more-from-travel-and-expense-management",
-        "image": "https://media.itwire.com/2026/11/30/why-2027-will-be-the-year-businesses-demand-more-from-travel-and-expense-management-282463c692cd.webp",
-        "publishedAt": "2026-11-30T00:40:50Z",
+        "id": "3d503c3ade75062a2543d09c941223df",
+        "title": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails",
+        "description": "U.K. Prime Minister Andy Burnham is warning that the development of artificial intelligence could outpace human control. He is urging global guardrails to manage it. Burnham says controlling AI will...",
+        "content": "LONDON (AP) — The development of artificial intelligence is in danger of speeding beyond human control and the world urgently needs to build guardrails to control it, U.K. Prime Minister Andy Burnham said Monday.\nBurnham said controlling AI will be t... [2413 chars]",
+        "url": "https://www.sfgate.com/news/world/article/uk-s-burnham-warns-the-world-is-at-an-ai-tipping-22556570.php",
+        "image": "https://s.hdnux.com/photos/01/70/05/00/31477770/3/rawImage.jpg",
+        "publishedAt": "2026-11-30T16:56:57Z",
         "lang": "en",
         "source": {
-            "id": "10cbfb3760cfcdeb78c733c527f0e814",
-            "name": "iTWire",
-            "url": "https://itwire.com",
-            "country": "au"
+            "id": "384b3c633f1aa3e0a1bcb208f94d519d",
+            "name": "SFGATE",
+            "url": "https://www.sfgate.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "a52825cc9d65a61bc7e58811768c1692",
+        "title": "Iran's Security Chief Threatens To Attack A.I. Data Centers If U.S. Restarts War",
+        "description": "Iran's security chief is threatening to attack artificial intelligence data centers in the United States if President Trump restarts his war in Iran ... and it's part of a broader threat to unleash an economic crisis on American families.",
+        "content": "Iran's security chief is threatening to attack artificial intelligence data centers in the United States ifPresident Trump restarts his war in Iran ... and it's part of a broader threat to unleash an economic crisis on American families.\nMohsen Rezae... [691 chars]",
+        "url": "https://www.tmz.com/2026/11/30/iran-threatens-ai-data-centers-attack-if-war-resumes/",
+        "image": "https://imagez.tmz.com/image/2c/16by9/2026/11/30/2c01e742476b4fceb442d3dca8c06938_xl.png",
+        "publishedAt": "2026-11-30T16:48:30Z",
+        "lang": "en",
+        "source": {
+            "id": "869aa6d4178b4cc8a4cd0af3276979c5",
+            "name": "TMZ",
+            "url": "https://www.tmz.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "1c6a1bceb5d25adbfcb2db0628179b23",
+        "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+        "description": "By Lisa Eadicicco, CNN (CNN) — Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday. The company has also pushed back the early training process of its next model from",
+        "content": "By Lisa Eadicicco, CNN\n(CNN) — Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday.\nT... [2492 chars]",
+        "url": "https://abc17news.com/money/cnn-business-consumer/2026/11/30/anthropic-is-pausing-the-release-of-advanced-ai-models-to-improve-safety/",
+        "image": "https://abc17news.b-cdn.net/abc17news.com/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgzaGxnMXEwMDAzM2I2dG9oMGNjaHp0-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDNnOXhrbDAweDQyN293OWMxMDRwOWI.jpg",
+        "publishedAt": "2026-11-30T16:47:07Z",
+        "lang": "en",
+        "source": {
+            "id": "d5a02d07558c5563d72576efc406e608",
+            "name": "ABC17News.com",
+            "url": "https://abc17news.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "f20d743db6e2aeec436eb173e868bf5f",
+        "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+        "description": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday.",
+        "content": "Anthropic has paused the general release of new advanced artificial intelligence models to ensure safety and security measures keep up with the pace of development, CEO Dario Amodei wrote in an essay published Monday.\nThe company has also pushed back... [2461 chars]",
+        "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+        "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305298415.jpg?c=16x9&q=w_800,c_fill",
+        "publishedAt": "2026-11-30T16:47:07Z",
+        "lang": "en",
+        "source": {
+            "id": "26269dbc42635df9af8c24f3cdab8e37",
+            "name": "Cable News Network",
+            "url": "https://edition.cnn.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "fe1e2a12c6f218e2ed1fba5eb7040f66",
+        "title": "AI chatbots may change how young adults seek mental health support",
+        "description": "Young adults in the U.S. are turning to artificial intelligence (AI) chatbots for mental health guidance, according to a new study.",
+        "content": "Young adults in the U.S. are turning to artificial intelligence (AI) chatbots for mental health guidance, according to a new study.\nIn the study, published in JAMA Network Open, the researchers surveyed 1,500 young adults ages 18 to 24 to evaluate ho... [2896 chars]",
+        "url": "https://medicalxpress.com/news/2026-11-ai-chatbots-young-adults-mental.html",
+        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/chatbots-2.jpg",
+        "publishedAt": "2026-11-30T16:00:06Z",
+        "lang": "en",
+        "source": {
+            "id": "0a4c92a1a91d0994627a96e134064d69",
+            "name": "Medical Xpress",
+            "url": "https://medicalxpress.com",
+            "country": "gb"
         }
     }
 ]
