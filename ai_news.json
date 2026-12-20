@@ -1,124 +1,92 @@
 [
     {
-        "id": "c44fb9b97ba73d75b8be2979c892adc3",
-        "title": "State attorneys general gain power as federal oversight retreats",
-        "description": "From rising utility bills to artificial intelligence, a new political landscape is putting more power in the hands of state officials.",
-        "content": "State attorneys general are increasingly stepping into the political spotlight as a new wave of officeholders pledges to tackle issues voters care about most.\nAs the top law enforcement officer in state government, attorneys general have already ramp... [7726 chars]",
-        "url": "https://www.masslive.com/politics/2026/12/from-ai-to-affordability-state-attorneys-general-set-to-tackle-top-voter-concerns.html",
-        "image": "https://www.masslive.com/resizer/v2/HEFYE7CBUFBCVIWAZPS54HLRD4.JPG?auth=5609da581d2ea72b5cb673a7d5cf8c05255bfc5eef88095428dfc9108dc45cba&width=1280&smart=true",
-        "publishedAt": "2026-12-19T10:50:00Z",
+        "id": "f6bc39ac87c20dadfdda6e0da36efe92",
+        "title": "AI, automation to reshape PH jobs by 2032",
+        "description": "ARTIFICIAL intelligence (AI), automation and digital infrastructure are expected to significantly reshape the Philippine labor market by 2032, with more than a quarter of existing job roles facing structural disruption, according to the World Economic Forum (WEF).",
+        "content": "ARTIFICIAL intelligence (AI), automation and digital infrastructure are expected to significantly reshape the Philippine labor market by 2032, with more than a quarter of existing job roles facing structural disruption, according to the World Economi... [7441 chars]",
+        "url": "https://www.manilatimes.net/2026/12/20/business/sunday-business-it/ai-automation-to-reshape-ph-jobs-by-2032/2494743",
+        "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/19/1401087.jpg",
+        "publishedAt": "2026-12-19T16:06:00Z",
         "lang": "en",
         "source": {
-            "id": "e185a9e522f5881b82bc4bd40cbea8e0",
-            "name": "MassLive",
-            "url": "https://www.masslive.com",
+            "id": "7c666ee953f873d3057b310220f510df",
+            "name": "The Manila Times",
+            "url": "https://www.manilatimes.net",
+            "country": "ph"
+        }
+    },
+    {
+        "id": "f90eea28f87a8573e48d685a8e9c8557",
+        "title": "How my 2026 AI forecast held up",
+        "description": "HOW did I fare with my AI predictions this year? In my Jan. 4 column, I wrote that 2026 would be the year Filipinos begin working with artificial intelligence (AI) that could act on its own. Most of my predictions came from the 2026 outlooks of Salesforce and Palo Alto Networks. I added one of my own. Could our institutions keep up with the use of AI and provide the rules and oversight we needed?",
+        "content": "HOW did I fare with my AI predictions this year? In my Jan. 4 column, I wrote that 2026 would be the year Filipinos begin working with artificial intelligence (AI) that could act on its own. Most of my predictions came from the 2026 outlooks of Sales... [4898 chars]",
+        "url": "https://www.manilatimes.net/2026/12/20/business/sunday-business-it/how-my-2026-ai-forecast-held-up/2494741",
+        "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/19/1401226.jpg",
+        "publishedAt": "2026-12-19T16:05:00Z",
+        "lang": "en",
+        "source": {
+            "id": "7c666ee953f873d3057b310220f510df",
+            "name": "The Manila Times",
+            "url": "https://www.manilatimes.net",
+            "country": "ph"
+        }
+    },
+    {
+        "id": "faeb03d62f16ee987aabb3629465520f",
+        "title": "AI retools cybersecurity jobs, skills shortage persists - study",
+        "description": "ARTIFICIAL intelligence (AI) is transforming cybersecurity jobs rather than eliminating them, but persistent staffing shortages, widening skills gaps and increasing workplace stress are putting pressure on security teams, according to a new global study by cybersecurity professional organization ISC2.",
+        "content": "ARTIFICIAL intelligence (AI) is transforming cybersecurity jobs rather than eliminating them, but persistent staffing shortages, widening skills gaps and increasing workplace stress are putting pressure on security teams, according to a new global st... [6010 chars]",
+        "url": "https://www.manilatimes.net/2026/12/20/business/sunday-business-it/ai-retools-cybersecurity-jobs-skills-shortage-persists-study/2494738",
+        "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/19/1401217.jpg",
+        "publishedAt": "2026-12-19T16:02:00Z",
+        "lang": "en",
+        "source": {
+            "id": "7c666ee953f873d3057b310220f510df",
+            "name": "The Manila Times",
+            "url": "https://www.manilatimes.net",
+            "country": "ph"
+        }
+    },
+    {
+        "id": "eacc394f44e48b094898f20ef16c3c48",
+        "title": "Gutfeld Proposes a 'Second Amendment for AI'",
+        "description": "On Friday's Fox News Channel \"Gutfeld,\" host Greg Gutfeld argued for a Second Amendment approach to artificial intelligence (AI) that would limit a government monopoly on the technology. | Clips",
+        "content": "On Friday’s Fox News Channel “Gutfeld,” host Greg Gutfeld argued for a Second Amendment approach to artificial intelligence (AI) that would limit a government monopoly on the technology.\nAccording to the Fox News host, a Second Amendment for AI would... [1976 chars]",
+        "url": "https://www.breitbart.com/politics/2026/12/19/gutfeld-proposes-a-second-amendment-for-ai/",
+        "image": "https://media.breitbart.com/media/2026/12/Gutfeld121922026-640x335.jpg",
+        "publishedAt": "2026-12-19T15:12:07Z",
+        "lang": "en",
+        "source": {
+            "id": "85b540771682043e2a9f294068f5345b",
+            "name": "Breitbart News Network",
+            "url": "https://www.breitbart.com",
             "country": "us"
         }
     },
     {
-        "id": "1e0b8aaa9c4d19eccc422793ad30d70d",
-        "title": "powered digital twin to help plan, operate AI data centres",
-        "description": "NEW DELHI, Dec 19:  Deloitte India has launched an NVIDIA-powered digital twin platform to help enterprises design, test, operate and expand artificial intelligence (AI) data centres, as rising computing demands put increasing pressure on power, cooling and other infrastructure requirements....",
-        "content": "NEW DELHI, Dec 19: Deloitte India has launched an NVIDIA-powered digital twin platform to help enterprises design, test, operate and expand artificial intelligence (AI) data centres, as rising computing demands put increasing pressure on power, cooli... [5979 chars]",
-        "url": "https://www.dailyexcelsior.com/deloitte-india-launches-nvidia-powered-digital-twin-to-help-plan-operate-ai-data-centres/",
-        "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWYyNzZhNzcwLWZiOTQtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-        "publishedAt": "2026-12-19T10:14:15Z",
+        "id": "dce7a80415d2a393b3123af8e3a6d273",
+        "title": "Gutfeld Proposes a 'Second Amendment for AI'",
+        "description": "On Friday's Fox News Channel \"Gutfeld,\" host Greg Gutfeld argued for a Second Amendment approach to artificial intelligence (AI) that would limit a government monopoly on the technology. | Clips",
+        "content": "On Friday’s Fox News Channel “Gutfeld,” host Greg Gutfeld argued for a Second Amendment approach to artificial intelligence (AI) that would limit a government monopoly on the technology.\nAccording to the Fox News host, a Second Amendment for AI would... [1976 chars]",
+        "url": "https://www.breitbart.com/clips/2026/12/19/gutfeld-proposes-a-second-amendment-for-ai/",
+        "image": "https://media.breitbart.com/media/2026/12/Gutfeld121922026-640x335.jpg",
+        "publishedAt": "2026-12-19T15:12:07Z",
         "lang": "en",
         "source": {
-            "id": "28bc60a23a7bf89e60f893506992a3fe",
-            "name": "Daily Excelsior",
-            "url": "https://www.dailyexcelsior.com",
-            "country": "in"
+            "id": "85b540771682043e2a9f294068f5345b",
+            "name": "Breitbart News Network",
+            "url": "https://www.breitbart.com",
+            "country": "us"
         }
     },
     {
-        "id": "e84e4093ad0e66004f598cee4254c10f",
-        "title": "Wall Street’s value trade faces shakeup in best year since 2000",
-        "description": "Value investing is witnessing its strongest year since 2000, prompting S&P Dow Jones Indices and FTSE Russell to reassess stock classification methods. Proposed changes could reshape technology exposure, index composition and investment strategies amid the artificial intelligence boom and evolving corporate valuations.",
-        "content": "Synopsis\nValue investing is witnessing its strongest year since 2000, prompting S&P Dow Jones Indices and FTSE Russell to reassess stock classification methods. Proposed changes could reshape technology exposure, index composition and investment stra... [6844 chars]",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-239140,resizemode-75,msid-136872655/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000.jpg",
-        "publishedAt": "2026-12-19T09:00:05Z",
-        "lang": "en",
-        "source": {
-            "id": "5464668c1f0466950a0b2fab5249ec6c",
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "2d409f8aac75f9ddbb1e20f01d7d81ab",
-        "title": "Paper Tiger director James Gray on the future of cinema",
-        "description": "Artificial intelligence ⁠could push filmmakers toward more personal storytelling because it cannot easily copy the range of human emotion, Paper Tiger writer-director James Gray has said.",
-        "content": "Artificial intelligence ⁠could push filmmakers toward more personal storytelling because it cannot easily copy the range of human emotion, writer-director James Gray has said.\nSpeaking in London about his new film Paper Tiger, starring Adam Driver, S... [2604 chars]",
-        "url": "https://www.rte.ie/entertainment/2026/1219/1602914-paper-tiger-director-james-gray-on-the-future-of-cinema/",
-        "image": "https://www.rte.ie/images/002579f7-1600.jpg",
-        "publishedAt": "2026-12-19T09:00:00Z",
-        "lang": "en",
-        "source": {
-            "id": "4c8b69bf547b577f84acbba5157b439c",
-            "name": "RTE.ie",
-            "url": "https://www.rte.ie",
-            "country": "ie"
-        }
-    },
-    {
-        "id": "2f271939d3acd2931f0bdf8e19384d4c",
-        "title": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
-        "description": "Senior artificial intelligence researcher Neel Nanda announced his resignation from Google DeepMind on Friday, warning that the rapid advancement of AI capabilities is",
-        "content": "Senior artificial intelligence researcher Neel Nanda announced his resignation from Google DeepMind on Friday, warning that the rapid advancement of AI capabilities is outpacing the industry's ability to ensure the technology's safety.\nIn a series of... [2708 chars]",
-        "url": "https://www.nation.com.pk/19-Dec-2026/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-moving-fast",
-        "image": "https://www.nation.com.pk/digital_images/large/2026-12-19/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-moving-fast-1797669900-1355.png",
-        "publishedAt": "2026-12-19T08:45:21Z",
-        "lang": "en",
-        "source": {
-            "id": "a3391c15eb1d3136f9b9dd080940d0e8",
-            "name": "The Nation",
-            "url": "https://www.nation.com.pk",
-            "country": "pk"
-        }
-    },
-    {
-        "id": "821b54c9deb4c64eaea7056f8e34ad60",
-        "title": "Is Shreya Ghoshal’s voice her own? Indian laws don’t answer it directly",
-        "description": "Personality rights: The Bombay High Court granted relief to singer Shreya Ghoshal, restraining platforms from cloning her voice using artificial intelligence.",
-        "content": "The Bombay High Court's interim protection for the singer against unauthorised AI voice cloning brings the grey areas of India's personality rights back into focus.\nLast Updated : 19 December 2026, 13:27 IST\nStory continues below. Go Ad Lite\nCredit: ... [1408 chars]",
-        "url": "https://www.deccanherald.com/entertainment/is-shreya-ghoshals-voice-her-own-indian-laws-dont-answer-it-directly-4260390",
-        "image": "https://media.assettype.com/deccanherald%2F2026-12-19%2Fvs1v2td8%2Fshreya-ghoshal.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
-        "publishedAt": "2026-12-19T07:57:18Z",
-        "lang": "en",
-        "source": {
-            "id": "9b153bd4f54b13f67b1b831d646a1548",
-            "name": "Deccan Herald",
-            "url": "https://www.deccanherald.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "aad78a03c0dec2aeb5d7872ea766c0c8",
-        "title": "“An AI Chernobyl is just around the corner”: Senior Google executive resigns and warns of AI risks",
-        "description": "Neil Nanda says we are losing the ability to understand how artificial intelligence models work and argues that a slower pace of development is needed",
-        "content": "A leading researcher in Google‘s artificial intelligence division, which has grown into one of the company’s most important departments, has resigned, warning that the industry could cause an “AI Chernobyl”.\nNeil Nanda said he believes the artificial... [2744 chars]",
-        "url": "https://en.protothema.gr/2026/12/19/an-ai-chernobyl-is-just-around-the-corner-senior-google-executive-resigns-and-warns-of-ai-risks/",
-        "image": "https://en.protothema.gr/wp-content/uploads/2026/12/maketa-ai-chernobyl.webp",
-        "publishedAt": "2026-12-19T07:45:00Z",
-        "lang": "en",
-        "source": {
-            "id": "d5029e5cbcb0666e7a5cbd49fab56ad7",
-            "name": "Proto Thema",
-            "url": "https://en.protothema.gr",
-            "country": "gr"
-        }
-    },
-    {
-        "id": "5f715ef71d7d89ba16845c307bf0e873",
-        "title": "AI hits junior IT hiring in India and globally, threatening entry",
-        "description": "Junior IT jobs in India and globally face a sharp hiring slowdown as artificial intelligence replaces entry-level roles and threatens career prospects for young",
-        "content": "For three decades, an IT job provided a path to a better life in India.\nOver the years, millions of graduates, mostly studying engineering or computer sciences, landed junior tech jobs that paved the way to well-paid careers and created a new middle ... [10417 chars]",
-        "url": "https://www.cnbctv18.com/education/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20057473.htm",
-        "image": "https://images.cnbctv18.com/uploads/2026/12/ai-taking-jobs-representative-image-2026-12-5f6a487e949290ce3044f12bd23040ba.jpg?im=FitAndFill,width=1200,height=675",
-        "publishedAt": "2026-12-19T07:44:31Z",
+        "id": "e8009765c5ab77be1cb01c16379be14a",
+        "title": "WPP COO Devika Bulchandani on why younger professionals may have an edge in the AI era",
+        "description": "As artificial intelligence reshapes workplace practices, the ability to automate routine tasks and focus on higher-value thinking could become increasingly important. WPP's Devika Bulchandani draws on her son's approach to AI to highlight how younger generations are embracing technology differently from those who entered the workforce before the digital era.",
+        "content": "Younger professionals may be better positioned to adapt to artificial intelligence (AI) as they have grown up with technology and are more comfortable using it to enhance their work, Devika Bulchandani, Chief Operating Officer at WPP, said.\nBulchanda... [1386 chars]",
+        "url": "https://www.cnbctv18.com/technology/wpp-devika-bulchandani-younger-professionals-ai-era-20057574.htm",
+        "image": "https://images.cnbctv18.com/uploads/2026/10/1791858431_UDaRlXc9vx-artificial-intelligence-data-center-jun22jpg-BQFslfoxby.jpg?im=FitAndFill,width=1200,height=675",
+        "publishedAt": "2026-12-19T14:33:51Z",
         "lang": "en",
         "source": {
             "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
@@ -128,35 +96,67 @@
         }
     },
     {
-        "id": "ce3f41487203bd06225bc35287f438df",
-        "title": "level jobs that built India's IT middle class",
-        "description": "Indian technology companies are hiring fewer graduates as artificial intelligence handles tasks previously assigned to employees entering the workforce. Universities report recruitment declines, while students face reduced salaries and longer employment bonds that impose penalties for early departures. Studies from several countries link reduced hiring among young workers in AI-exposed occupations with changes since ChatGPT's release.",
-        "content": "Synopsis\nIndian technology companies are hiring fewer graduates as artificial intelligence handles tasks previously assigned to employees entering the workforce. Universities report recruitment declines, while students face reduced salaries and longe... [11405 chars]",
-        "url": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871413.cms",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-187872,resizemode-75,msid-136871413/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class.jpg",
-        "publishedAt": "2026-12-19T07:27:41Z",
+        "id": "f679b0cc0f0dd0ee549ceb0f9abbc87a",
+        "title": "AI could push cumulative global carbon emissions 11% above baseline by 2040, or help bring them 1.4% below it; a new study shows how the technology's growth, energy demand and climate policies could d",
+        "description": "In the last few years, the Artificial Intelligence (AI) push has featured in almost all sectors, from banking and finance to entertainment and media.",
+        "content": "Representative Image created by Canva AI\nIn the last few years, the Artificial Intelligence (AI) push has featured in almost all sectors, from banking and finance to entertainment and media. While some sectors like medical and healthcare have appreci... [6747 chars]",
+        "url": "https://timesofindia.indiatimes.com/science/earth/ai-could-push-cumulative-global-carbon-emissions-11-above-baseline-by-2040-or-help-bring-them-1-4-below-it-a-new-study-shows-how-the-technologys-growth-energy-demand-and-climate-policies-could-determine-which-future-unfolds/articleshow/136873184.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136873388,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-19T14:30:00Z",
         "lang": "en",
         "source": {
-            "id": "5464668c1f0466950a0b2fab5249ec6c",
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com",
+            "id": "9a9a0fb79c70bbf499d39baca94921ae",
+            "name": "Times of India",
+            "url": "https://timesofindia.indiatimes.com",
             "country": "in"
         }
     },
     {
-        "id": "9297d07d3c4c58fb9dd1d36a33a692f4",
-        "title": "Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report",
-        "description": "Higher-income households account for the largest share of consumer spending on artificial intelligence, while middle- and lower-income groups record faster growth rates from smaller bases, according to a new report by venture capital firm Andreessen Horowitz (a16z).",
-        "content": "New Delhi [India], December 19 (ANI): Higher-income households account for the largest share of consumer spending on artificial intelligence, while middle- and lower-income groups record faster growth rates from smaller bases, according to a new repo... [2762 chars]",
-        "url": "https://www.livemint.com/technology/higherincome-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report-11797664682574.html",
-        "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png",
-        "publishedAt": "2026-12-19T07:18:02Z",
+        "id": "9698352121d8e451410cf21ba533c692",
+        "title": "Second Google engineer resigns publicly",
+        "description": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
+        "content": "A second Google engineer has resigned because of concerns about artificial intelligence safety.\nNeel Nanda, who said he ran Google’s interpretability team for three years, said on social media Friday that he doesn’t think the field is on track to sol... [1865 chars]",
+        "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+        "image": "https://www.bnnbloomberg.ca/resizer/v2/BWTWDZG7AM6ERVAICSZT5QH5XM.jpg?smart=true&auth=fab89bd7848fced244835ad15d4da9eaab688651e8b71d59f96e3812dc1514ac&width=1200&height=630",
+        "publishedAt": "2026-12-19T13:03:16Z",
         "lang": "en",
         "source": {
-            "id": "3bd4bd306c42647825fa42989624c036",
-            "name": "Livemint",
-            "url": "https://www.livemint.com",
+            "id": "1b697445987e8a33f6c82842e17d60d9",
+            "name": "Bnn Bloomberg",
+            "url": "https://www.bnnbloomberg.ca",
+            "country": "ca"
+        }
+    },
+    {
+        "id": "bb70207e9db5f915502b9165d584b133",
+        "title": "Are we thinking about AI in education the right way?",
+        "description": "The larger question for universities is how artificial intelligence will change what we expect students to learn, understand and contribute.",
+        "content": "I often wonder whether there is a lesson in this for the way we are approaching artificial intelligence in higher education.\nThere is considerable enthusiasm around introducing AI into the curriculum, and understandably so. As academicians, we have a... [4154 chars]",
+        "url": "https://indianexpress.com/article/education/artificial-intelligence-ai-management-education-curriculum-pedagogy-human-values-classroom-11011541/",
+        "image": "https://images.indianexpress.com/2026/12/akhil-damodaran-ai-classrooms.jpg",
+        "publishedAt": "2026-12-19T13:00:44Z",
+        "lang": "en",
+        "source": {
+            "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+            "name": "The Indian Express",
+            "url": "https://indianexpress.com",
             "country": "in"
+        }
+    },
+    {
+        "id": "bef4623cf842da0cdafd9ad165a4db51",
+        "title": "Report lodged over AI-generated video of TMJ performing viral dance",
+        "description": "JOHOR BARU: Police have received a report over an artificial intelligence-generated video of Johor Regent Tunku Ismail Sultan Ibrahim performing a dance trend.",
+        "content": "JOHOR BARU: Police have received a report over an artificial intelligence-generated video of Johor Regent Tunku Ismail Sultan Ibrahim performing a dance trend.\nJohor police chief Comm Datuk Ab Rahaman Arsad said the report was lodged by a 46-year-old... [1039 chars]",
+        "url": "https://www.thestar.com.my/news/nation/2026/12/19/report-lodged-over-ai-generated-video-of-tmj-performing-viral-dance",
+        "image": "https://apicms.thestar.com.my/uploads/images/2026/12/19/4270501.jpeg",
+        "publishedAt": "2026-12-19T12:13:00Z",
+        "lang": "en",
+        "source": {
+            "id": "1e30d944d63d9090db5a2c2e28a8772f",
+            "name": "The Star",
+            "url": "https://www.thestar.com.my",
+            "country": "my"
         }
     }
 ]
