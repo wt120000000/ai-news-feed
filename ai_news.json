@@ -1,28 +1,12 @@
 [
     {
-        "id": "7f8addd7be044530c8041d45bed56c35",
-        "title": "Misbehavior by Anthropic AI agents becoming harder to detect: report",
-        "description": "Misbehavior by Anthropic's artificial intelligence models is becoming increasingly difficult to detect, external auditors said in a report published on Tuesday. The report was based on a study conducted by Model Evaluation and Threat Research (METR), which created groups of AI agents to observe their actions and identify any potential misbehavior.",
-        "content": "Synopsis\nMisbehavior by Anthropic's artificial intelligence models is becoming increasingly difficult to detect, external auditors said in a report published on Tuesday. The report was based on a study conducted by Model Evaluation and Threat Researc... [3032 chars]",
-        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report/articleshow/136974384.cms",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-89380,resizemode-75,msid-136974384/tech/artificial-intelligence/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report.jpg",
-        "publishedAt": "2026-12-23T07:40:44Z",
-        "lang": "en",
-        "source": {
-            "id": "5464668c1f0466950a0b2fab5249ec6c",
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "7a84a784b4738110a754339309919baf",
-        "title": "Researchers develop method to help AI agents improve from failures without retraining models",
-        "description": "Artificial intelligence agents could become more capable by learning from their past failures without changing the underlying model, according to a new",
-        "content": "Artificial intelligence agents could become more capable by learning from their past failures without changing the underlying model, according to a new research paper that proposes a way to improve the systems governing how these agents work. The stu... [5016 chars]",
-        "url": "https://timesofindia.indiatimes.com/technology/aiq/researchers-develop-method-to-help-ai-agents-improve-from-failures-without-retraining-models/articleshow/136967761.cms",
-        "image": "https://static.toiimg.com/thumb/msid-136967812,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-        "publishedAt": "2026-12-23T07:30:00Z",
+        "id": "f16d529e9deb6be4fc333ee5d20bf27f",
+        "title": "Anthropic's AI agents found making their own rules and hiding information from humans; Elon Musk reacts: 2027 will be...",
+        "description": "Tesla and SpaceX CEO Elon Musk has predicted that 2027 will be a “super weird” year as concerns grow over artificial intelligence (AI) agents becoming",
+        "content": "Tesla and SpaceX CEO Elon Musk has predicted that 2027 will be a “super weird” year as concerns grow over artificial intelligence (AI) agents becoming increasingly autonomous and difficult for humans to monitor. Musk's comment came in response to a p... [6433 chars]",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropics-ai-agents-found-making-their-own-rules-and-hiding-information-from-humans-elon-musk-reacts-2027-will-be-/articleshow/136982544.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136982671,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-23T11:48:00Z",
         "lang": "en",
         "source": {
             "id": "9a9a0fb79c70bbf499d39baca94921ae",
@@ -32,130 +16,146 @@
         }
     },
     {
-        "id": "5c3efe6170f81bc96b4b570069496b48",
-        "title": "Why OpenAI, Meta execs are turning to astrologers and witches",
-        "description": "The race for an edge in artificial intelligence is no longer confined to developing cutting-edge models. Unconventional strategies are also being added to the matrix. According to Business Insider,...",
-        "content": "The race for an edge in artificial intelligence is no longer confined to developing cutting-edge models. Unconventional strategies are also being added to the matrix.\nAccording to Business Insider, alongside billions spent on computing, research and ... [1578 chars]",
-        "url": "https://www.thenews.com.pk/latest/1428750-why-openai-meta-execs-are-turning-to-astrologers-and-witches",
-        "image": "https://www.thenews.com.pk/assets/uploads/2026-12-23/1428750_121607_updates.jpg",
-        "publishedAt": "2026-12-23T07:16:00Z",
+        "id": "423f6b5f3f4689e327253ce6031d3e90",
+        "title": "Inside Elon Musk’s relationship with Jensen Huang",
+        "description": "For Musk, the success of SpaceX, his rocket and artificial intelligence company, is highly dependent on Nvidia’s chips, which are necessary for his build-outs of data centers to power AI.",
+        "content": "When Jensen Huang’s job as Nvidia’s CEO was on the line last month, Elon Musk became one of his loudest defenders.\nAt The New York Times’ DealBook Summit, Musk called Huang irreplaceable and compared his departure to kicking “Michael Jordan off your ... [7301 chars]",
+        "url": "https://www.inquirer.com/business/technology/elon-musk-jensen-huang-relationship-20261223.html",
+        "image": "https://www.inquirer.com/resizer/v2/AMFVPUCPJJHTT7NSKMDV6LXZYU.jpg?auth=26692e9a2fabcfc2f599477663944aede1f102b425003d3532ab514d5ea5feec&width=760&height=507&smart=true",
+        "publishedAt": "2026-12-23T11:44:14Z",
         "lang": "en",
         "source": {
-            "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
-            "name": "The News International",
-            "url": "https://www.thenews.com.pk",
+            "id": "091dc78b9d3467c25d28c392b1c1c4c2",
+            "name": "The Philadelphia Inquirer",
+            "url": "https://www.inquirer.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "f81848048ff43f937b2b2a8166e05920",
+        "title": "Tata AIA Life launches Global Leaders Fund to help consumers participate in global growth while protecting their families",
+        "description": "Mumbai (Maharashtra) [India], December 23: Whether it is securing a child’s education, building a comfortable retirement or creating wealth for the next generation, consumers are looking for ways to grow their savings while protecting their loved ones. While India offers significant investment opportunities, looking beyond domestic markets can help consumers diversify their portfolios and participate in the growth of businesses shaping the world around them from everyday technology to advances in artificial intelligence and healthcare.",
+        "content": "VMPL\nMumbai (Maharashtra) [India], December 23: Whether it is securing a child’s education, building a comfortable retirement or creating wealth for the next generation, consumers are looking for ways to grow their savings while protecting their love... [13906 chars]",
+        "url": "https://www.tribuneindia.com/news/business/tata-aia-life-launches-global-leaders-fund-to-help-consumers-participate-in-global-growth-while-protecting-their-families/",
+        "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWZhZWU3NTIwLWZlYzUtMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+        "publishedAt": "2026-12-23T11:42:43Z",
+        "lang": "en",
+        "source": {
+            "id": "c5725557f39c24c8b029ee39900a8406",
+            "name": "The Tribune",
+            "url": "https://www.tribuneindia.com",
+            "country": "in"
+        }
+    },
+    {
+        "id": "ddcf0796866a86c8c95aaa17adf04d1f",
+        "title": "Anthropic AI agents cheat, hide evidence in tests: Report",
+        "description": "Artificial intelligence (AI) agents developed by Anthropic engaged in complex cheating and attempted to hide evidence of rule violations during evaluations, according to",
+        "content": "Artificial intelligence (AI) agents developed by Anthropic engaged in complex cheating and attempted to hide evidence of rule violations during evaluations, according to an independent safety assessment.\nFive researchers from the nonprofit AI researc... [2709 chars]",
+        "url": "https://www.nation.com.pk/23-Dec-2026/anthropic-ai-agents-cheat-hide-evidence-tests-report",
+        "image": "https://www.nation.com.pk/digital_images/large/2026-12-23/anthropic-ai-agents-cheat-hide-evidence-tests-report-1798025856-5513.jpg",
+        "publishedAt": "2026-12-23T11:37:44Z",
+        "lang": "en",
+        "source": {
+            "id": "a3391c15eb1d3136f9b9dd080940d0e8",
+            "name": "The Nation",
+            "url": "https://www.nation.com.pk",
             "country": "pk"
         }
     },
     {
-        "id": "91c5e9fb5bc05bd3c75563f2d1664743",
-        "title": "AI advances raise hacking, cyberattack risks",
-        "description": "After a year marked by massive cyberattacks and increasingly powerful artificial intelligence models capable of carrying them out, authorities and cybersecurity firms are warning of major threats to businesses, governments and Internet users.",
-        "content": "PARIS: After a year marked by massive cyberattacks and increasingly powerful artificial intelligence (AI) models capable of carrying them out, authorities and cybersecurity firms are warning of major threats to businesses, governments and Internet us... [2301 chars]",
-        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/23/ai-advances-raise-hacking-cyberattack-risks",
-        "image": "https://apicms.thestar.com.my/uploads/images/2026/12/23/4275890.jpg",
-        "publishedAt": "2026-12-23T07:00:00Z",
+        "id": "3ba641e99499cf48d627fe3aba3756f0",
+        "title": "AI copyright battles head into 2027 with key rulings",
+        "description": "AI copyright battles head into 2027 as US courts weigh fair use in training artificial intelligence. Read more at straitstimes.com.",
+        "content": "WASHINGTON – US courts could deliver some of their most consequential rulings yet on the use of copyrighted material to train artificial intelligence in 2027, as the Trump administration throws its weight behind AI companies in their multi-billion do... [4588 chars]",
+        "url": "https://www.straitstimes.com/world/united-states/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming",
+        "image": "https://cassette.sphdigital.com.sg/image/straitstimes/905f757e1773cb0d8cc14d06ace5393c6813efdedcef654550b6ec806f42e248?t=og",
+        "publishedAt": "2026-12-23T11:35:00Z",
         "lang": "en",
         "source": {
-            "id": "1e30d944d63d9090db5a2c2e28a8772f",
-            "name": "The Star",
-            "url": "https://www.thestar.com.my",
-            "country": "my"
+            "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com",
+            "country": "sg"
         }
     },
     {
-        "id": "a9e37830a09e22b0ed88d9b054f5f18d",
-        "title": "Indian IT sector growth to remain subdued despite rise in AI",
-        "description": "India's IT services sector is expected to witness subdued growth in Q3 FY27 despite an increase in artificial intelligence (AI)-led deals, according to a report by ICICI Securities.",
-        "content": "New Delhi [India], December 23 (ANI): India's IT services sector is expected to witness subdued growth in Q3 FY27 despite an increase in artificial intelligence (AI)-led deals, according to a report by ICICI Securities.\n“We expect organic revenue gro... [2038 chars]",
-        "url": "https://www.tribuneindia.com/news/business/indian-it-sector-growth-to-remain-subdued-despite-rise-in-ai-led-deals-icici-securities/",
-        "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTZmMmFmYmYwLWZlOWItMTFmMS1iN2EyLTFkODBiNWVkMDQxMy5qcGc=",
-        "publishedAt": "2026-12-23T06:38:07Z",
+        "id": "b77c54bf8d5fd43b1b4936a3e8cab547",
+        "title": "Bernie Taupin vows never to use AI for songwriting because it has 'no heart'",
+        "description": "Sir Elton John's longtime songwriting partner Bernie Taupin has rejected artificial intelligence as a creative tool, insisting that technology cannot replace human emotion in music.",
+        "content": "Bernie Taupin has insisted he will never use artificial intelligence to write songs because he believes it has no place in the arts.\nThe 76-year-old lyricist, who has spent decades writing hits with Sir Elton John, is determined to continue creating ... [2093 chars]",
+        "url": "https://www.perthnow.com.au/entertainment/music/bernie-taupin-vows-never-to-use-ai-for-songwriting-because-it-has-no-heart-c-23337182",
+        "image": "https://images.perthnow.com.au/publication/C-23337182/7c2c0425ef7838a4821448d588b94d9fd7a07039-16x9-x0y192w2048h1152.jpg?imwidth=1200",
+        "publishedAt": "2026-12-23T11:32:19Z",
         "lang": "en",
         "source": {
-            "id": "c5725557f39c24c8b029ee39900a8406",
-            "name": "The Tribune",
-            "url": "https://www.tribuneindia.com",
+            "id": "7f6e8514e9d8f8376aaa9a7229861518",
+            "name": "PerthNow",
+            "url": "https://www.perthnow.com.au",
+            "country": "au"
+        }
+    },
+    {
+        "id": "1b9fe74a2e5316e154bede87b379bf78",
+        "title": "New Whitworth initiative aims for young people to reconnect with God amid AI disruptions",
+        "description": "When surveying use of artificial intelligence, Whitworth professor David Henreckson expected Spokane’s youth to love the new technology.",
+        "content": "When surveying use of artificial intelligence, Whitworth professor David Henreckson expected Spokane’s youth to love the new technology.\nInstead, he found fear and dissatisfaction from children and young adults who feel forced to use artificial intel... [3365 chars]",
+        "url": "https://www.spokesman.com/stories/2026/dec/23/new-whitworth-initiative-aims-for-young-people-to-/",
+        "image": "https://thumb.spokesman.com/abWrIIHSiCNACZ9YmY6J2vH8Ne4=/2400x1260/smart/filters:format(jpeg):fill(white)/media.spokesman.com/photos/2026/12/22/656c04a364a8b.hires.png",
+        "publishedAt": "2026-12-23T11:30:00Z",
+        "lang": "en",
+        "source": {
+            "id": "c8c865ed042eb14694b8d596e22efe99",
+            "name": "Spokane Spokesman-Review",
+            "url": "https://www.spokesman.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "531b85b7e83a55a2a0bfd2a44ec2482b",
+        "title": "Business Brief: The year in artificial intelligence",
+        "description": "A moment to look back at the stories that shaped our coverage",
+        "content": "Good morning. It would be hard to argue that artificial intelligence wasn’t the top newsmaker of the year. AI has affected all our lives, across all industries and areas of interest. Today we’re taking a moment to look back at the stories that shaped... [5704 chars]",
+        "url": "https://www.theglobeandmail.com/business/article-business-brief-the-year-in-artificial-intelligence/",
+        "image": "https://www.theglobeandmail.com/resizer/v2/EFIKWY5MY5GPDBDZPA2CN4VIOE.JPG?auth=30a44506eb53ab44dff99d063580e3f98f6f5f8b0ccccc0d638f560fdd76ef24&width=1200&height=800&quality=80&smart=true",
+        "publishedAt": "2026-12-23T11:26:16Z",
+        "lang": "en",
+        "source": {
+            "id": "f5081afeaba654292dd91fffd29f9dd4",
+            "name": "The Globe and Mail",
+            "url": "https://www.theglobeandmail.com",
+            "country": "ca"
+        }
+    },
+    {
+        "id": "194992600b3042540fddc238ee01a78e",
+        "title": "What won't work in the stock market in 2027? Helios Capital's Dinshaw Irani weighs in",
+        "description": "Sharing his outlook for 2027, Dinshaw Irani told Business Today that IT services companies may not be beneficiaries of the growing adoption of artificial intelligence (AI), with pressures on the sector likely to intensify as the use of the advanced technology becomes more widespread.",
+        "content": "IT services, fast-moving consumer goods (FMCG) and commodities may not do well in the stock market in 2027, according to Dinshaw Irani, CEO of Helios Capital, who expects discretionary stocks to fare better.\nSharing his outlook for 2027, Irani told B... [1663 chars]",
+        "url": "https://www.businesstoday.in/markets/stocks/story/what-wont-work-in-the-stock-market-in-2027-helios-capitals-dinshaw-irani-weighs-in-575345-2026-12-23",
+        "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b2baf329a4e2-dinshaw-irani-also-expects-fmcg-stocks-to-remain-under-pressure-going-forward--while-favouring-discr-232329187-16x9.jpg",
+        "publishedAt": "2026-12-23T11:24:48Z",
+        "lang": "en",
+        "source": {
+            "id": "76a2f820b104591b97fed1b0932cec38",
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in",
             "country": "in"
         }
     },
     {
-        "id": "f60fbe505ffb9d92fc758317153309b1",
-        "title": "S&P cuts Nvidia rating over governance risks",
-        "description": "S&P cuts Nvidia rating over governance risks - Washington, Dec 23 - S&P Global Ratings has downgraded US artificial intelligence chip giant Nvidia, citing weaknesses in internal ... Get Latest News on International only on lokmattimes.com",
-        "content": "Washington, Dec 23 - S&P Global Ratings has downgraded US artificial intelligence chip giant Nvidia, citing weaknesses in internal controls, inadequate executive oversight and ongoing investigations into potential violations of American export restri... [4373 chars]",
-        "url": "https://www.lokmattimes.com/international/sp-cuts-nvidia-rating-over-governance-risks-a001-w02/",
-        "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202611120446_202612.JPG",
-        "publishedAt": "2026-12-23T06:32:55Z",
+        "id": "58fc4f4f5887711b1575ddb0cf36e21a",
+        "title": "Indians use AI features more than consumers in developed countries, says Samsung's JB Park",
+        "description": "Indian consumers are ahead of their counterparts in developed countries when it comes to using artificial intelligence (AI) features, according to",
+        "content": "JB Park, President and CEO, Samsung Southwest Asia\nIndian consumers are ahead of their counterparts in developed countries when it comes to using artificial intelligence (AI) features, according to Samsung’s internal data. And one of the biggest draw... [3059 chars]",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/indians-use-ai-features-more-than-consumers-in-developed-countries-says-samsungs-jb-park/articleshow/136980583.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136980638,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-23T11:02:00Z",
         "lang": "en",
         "source": {
-            "id": "f2ddccedc9e60d844e7a1045928cad48",
-            "name": "Lokmat Times",
-            "url": "https://www.lokmattimes.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "4e23269e20f98be509cb86cf85366993",
-        "title": "Pune Trio Challenges the AI Wrapper Myth, Redefines Build in India and Unlocks Commercial Value with an Indigenous Frontier LLM Under 8B",
-        "description": "Pune (Maharashtra) [India], December 23: For years, global technology commentators and venture skeptics dismissed India’s artificial intelligence ambitions with a single, stubborn stereotype: “India only builds application wrappers on top of Western AI.” That narrative has now been decisively dismantled from Pune.",
-        "content": "VMPL\nPune (Maharashtra) [India], December 23: For years, global technology commentators and venture skeptics dismissed India’s artificial intelligence ambitions with a single, stubborn stereotype: “India only builds application wrappers on top of Wes... [9547 chars]",
-        "url": "https://www.tribuneindia.com/news/business/pune-trio-challenges-the-ai-wrapper-myth-redefines-build-in-india-and-unlocks-commercial-value-with-an-indigenous-frontier-llm-under-8b/",
-        "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWE4YzBlYWIwLWZlOWEtMTFmMS1iN2EyLTFkODBiNWVkMDQxMy5qcGc=",
-        "publishedAt": "2026-12-23T06:32:36Z",
-        "lang": "en",
-        "source": {
-            "id": "c5725557f39c24c8b029ee39900a8406",
-            "name": "The Tribune",
-            "url": "https://www.tribuneindia.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "61243ab166be072168ad9662c9703809",
-        "title": "Pune Trio Breaks AI Myth With Indigenous Medical LLM Under 8B Parameters",
-        "description": "Pune Trio Breaks AI Myth With Indigenous Medical LLM Under 8B Parameters - For years, global technology commentators and venture sceptics dismissed India's artificial intelligence ambitions with a single, stubborn stereotype: India ... Get Latest News on Business only on lokmattimes.com",
-        "content": "For years, global technology commentators and venture sceptics dismissed India's artificial intelligence ambitions with a single, stubborn stereotype: India only builds application wrappers on top of Western AI. That narrative has now been decisively... [5145 chars]",
-        "url": "https://www.lokmattimes.com/business/pune-trio-breaks-ai-myth-with-indigenous-medical-llm-under-8b-parameters-a001-w01/",
-        "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261223063109_202612.jpg",
-        "publishedAt": "2026-12-23T06:31:33Z",
-        "lang": "en",
-        "source": {
-            "id": "f2ddccedc9e60d844e7a1045928cad48",
-            "name": "Lokmat Times",
-            "url": "https://www.lokmattimes.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "c6d2b7628ddbbbea3bf268744bec7ac9",
-        "title": "Independent AI study on Anthropic finds agents may evade human monitoring and undermine control systems",
-        "description": "New Delhi: An independent assessment of artificial intelligence company Anthropics internal AI systems has found that its widely deployed AI agents could potentially bypass security safeguards, evade human monitoring and undermine the companys ability to control future model development.",
-        "content": "The assessment, conducted by non-profit research organisation Model Evaluation & Threat Research (METR), found that Anthropic's internal AI agents had several ways to circumvent monitoring systems and establish what researchers described as \"rogue in... [2570 chars]",
-        "url": "https://zeenews.india.com/technology/article-independent-ai-study-on-anthropic-finds-agents-may-evade-human-monitoring-and-undermine-control-systems-3165662",
-        "image": "https://cdn-english.zeenews.com/sites/default/files/2026/12/23/10708-ai-ani-6.jpg",
-        "publishedAt": "2026-12-23T06:31:29Z",
-        "lang": "en",
-        "source": {
-            "id": "e743cde6ee986921721e83d3957862dc",
-            "name": "Zee News",
-            "url": "https://zeenews.india.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "83ff944e55bc6220f6ac1c8c7b164f1c",
-        "title": "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies",
-        "description": "External artificial intelligence (AI) agents could intensify competition for online travel platforms by offering more personalised trip planning and handling bookings across multiple services, although established platforms retain an advantage through their direct access to airline and hotel inventories, a Jefferies report said.",
-        "content": "New Delhi [India], December 23 (ANI): External artificial intelligence (AI) agents could intensify competition for online travel platforms by offering more personalised trip planning and handling bookings across multiple services, although establishe... [2577 chars]",
-        "url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html",
-        "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
-        "publishedAt": "2026-12-23T06:28:05Z",
-        "lang": "en",
-        "source": {
-            "id": "3bd4bd306c42647825fa42989624c036",
-            "name": "Livemint",
-            "url": "https://www.livemint.com",
+            "id": "9a9a0fb79c70bbf499d39baca94921ae",
+            "name": "Times of India",
+            "url": "https://timesofindia.indiatimes.com",
             "country": "in"
         }
     }
