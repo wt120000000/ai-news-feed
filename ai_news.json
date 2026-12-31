@@ -1,108 +1,140 @@
 [
     {
-        "id": "77dd427935cf3851fc6c900d5a909f03",
-        "title": "India tests homegrown AI for translation of Parliament proceedings",
-        "description": "Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Information Technology (MeitY) informed the Lok Sabha on Wednesday.",
-        "content": "Synopsis\nGovernment departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics ... [2021 chars]",
-        "url": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-78968,resizemode-75,msid-137165988/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity.jpg",
-        "publishedAt": "2026-12-30T09:52:46Z",
+        "id": "77c23513dc8ac7f636358dfc98ebb3c6",
+        "title": "JPMorgan Chase CEO Jamie Dimon agrees that AI will eliminate jobs, but says that does not mean people won’t have other jobs; my advice to people is ...",
+        "description": "JPMorgan Chase CEO Jamie Dimon has acknowledged that artificial intelligence (AI) will eliminate jobs, but believes workers can continue to find",
+        "content": "JPMorgan Chase CEO Jamie Dimon has acknowledged that artificial intelligence (AI) will eliminate jobs, but believes workers can continue to find employment opportunities by developing the right skills. According to a report by Entrepreneur, Dimon sai... [5259 chars]",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/jpmorgan-chase-ceo-jamie-dimon-agrees-that-ai-will-eliminate-jobs-but-says-that-does-not-mean-people-wont-have-other-jobs-my-advice-to-people-is-/articleshow/137173693.cms",
+        "image": "https://static.toiimg.com/thumb/msid-137173718,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-30T14:11:00Z",
         "lang": "en",
         "source": {
-            "id": "5464668c1f0466950a0b2fab5249ec6c",
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com",
+            "id": "9a9a0fb79c70bbf499d39baca94921ae",
+            "name": "Times of India",
+            "url": "https://timesofindia.indiatimes.com",
             "country": "in"
         }
     },
     {
-        "id": "e18c870c8bbf3d5911b18016249cd027",
-        "title": "GCSA Releases Offensive Security Large Model MANTA, Opening Global Public Beta",
-        "description": "HONG KONG SAR – Media OutReach Newswire – 30 December 2026 – As artificial intelligence reshapes the global cybersecurity offense-defense landscape, the Global Cybersecurity Alliance (GCSA) has officially released MANTA, a large model for offensive cybersecurity, and opened a public beta to enterprises and research institutions worldwide.",
-        "content": "MANTA is a domain-specific large model developed in-house by GCSA for professional cybersecurity research. Starting from DeepSeek-V4.1-Flash-1214, it was further pre-trained and deeply post-trained on security-domain data, integrating professional re... [2061 chars]",
-        "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/media-outreach-newswire/gcsa-releases-offensive-security-large-model-manta-opening-global-public-beta/2499021",
-        "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/30/1410543.jpg",
-        "publishedAt": "2026-12-30T09:46:33Z",
+        "id": "b0af8a129ef6f00dcee885853d25ecb7",
+        "title": "Google Confirms Theft of Proprietary Code from Gemini AI Models Over Holiday Period",
+        "description": "Google confirmed on Tuesday, Dec. 29, that a hacker stole proprietary code from two of its artificial intelligence (AI) models – Gemini 4 Hydrogen and Gemini 4 Carbon – in a cybersecurity breach that occurred on Christmas Eve and Christmas Day. The intrusion took place inside an isolated, cloud-based testing environment used by the Alphabet-owned […]",
+        "content": "Google confirmed on Tuesday, Dec. 29, that a hacker stole proprietary code from two of its artificial intelligence (AI) models – Gemini 4 Hydrogen and Gemini 4 Carbon – in a cybersecurity breach that occurred on Christmas Eve and Christmas Day.\nThe i... [7556 chars]",
+        "url": "https://www.naturalnews.com/2026-12-30-google-confirms-theft-code-gemini-ai-models.html",
+        "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/google-gemini-ai-theft-proprietary-code-breach-ai-model-weights-8385-4aa0feec-original.jpg",
+        "publishedAt": "2026-12-30T14:06:37Z",
         "lang": "en",
         "source": {
-            "id": "7c666ee953f873d3057b310220f510df",
-            "name": "The Manila Times",
-            "url": "https://www.manilatimes.net",
-            "country": "ph"
-        }
-    },
-    {
-        "id": "be11c67a4fc83730f2dcaa9849f3d1ac",
-        "title": "Govt Bars Sensitive Data Uploads To Unapproved AI Platforms, Permits Indigenous Models On Secure Networks: MeitY",
-        "description": "New Delhi, Dec 30: Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Information Technology (MeitY) informed the Lok...",
-        "content": "New Delhi, Dec 30: Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of El... [2587 chars]",
-        "url": "https://www.dailyexcelsior.com/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/",
-        "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWQ1NWFjNDYwLTA0MzUtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
-        "publishedAt": "2026-12-30T09:46:05Z",
-        "lang": "en",
-        "source": {
-            "id": "28bc60a23a7bf89e60f893506992a3fe",
-            "name": "Daily Excelsior",
-            "url": "https://www.dailyexcelsior.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "5bd54874ecaee58527b26aa161f133a2",
-        "title": "ChatGPT 2026 India Trends",
-        "description": "While biryani remains the undisputed king of Indian dining tables, it surprisingly lost the top spot when citizens turned to artificial intelligence",
-        "content": "While biryani remains the undisputed king of Indian dining tables, it surprisingly lost the top spot when citizens turned to artificial intelligence for culinary guidance in 2026. According to the Indian edition of OpenAI's '2026 in ChatGPT' report r... [1176 chars]",
-        "url": "https://www.onmanorama.com/food/features/2026/12/28/chatgpt-india-cooking-doubts-2026.html",
-        "image": "https://img-mm.manoramaonline.com/content/dam/mm/mo/archive/pachakam/features/images/2026/12/12/openai-india-report-chatgpt-uses.jpg",
-        "publishedAt": "2026-12-30T09:46:04Z",
-        "lang": "en",
-        "source": {
-            "id": "60c457b35b486691319f105c3a760060",
-            "name": "Malayala Manorama",
-            "url": "https://www.onmanorama.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "00c1c36984aba765d8eb210cfe37d620",
-        "title": "Letters to the Editor | Dec. 30, 2026",
-        "description": "Inquirer readers on tariffs, artificial intelligence, and Jensen Huang.",
-        "content": "Interest rate reality\nHere’s a modest suggestion to President Donald Trump, who has accused the Federal Reserve of trying to “kill” the nation’s economy through rate hikes: Rather than sending emails to Federal Reserve officials and writing whiny soc... [3131 chars]",
-        "url": "https://www.inquirer.com/opinion/letters/letters-editor-december-30-2026-jensen-huang-federal-reserve-20261230.html",
-        "image": "https://www.inquirer.com/resizer/v2/3UTKJWCXMW5NGQDJVPSPMDRAPM.jpg?auth=b9d9578c68dffcf06e27f3f7f016e39774256d1845309ca98b55721753d7f314&width=760&height=507&smart=true",
-        "publishedAt": "2026-12-30T09:45:00Z",
-        "lang": "en",
-        "source": {
-            "id": "091dc78b9d3467c25d28c392b1c1c4c2",
-            "name": "The Philadelphia Inquirer",
-            "url": "https://www.inquirer.com",
+            "id": "188e9ebf53d05fc7ba360240a0b28154",
+            "name": "Natural News",
+            "url": "https://www.naturalnews.com",
             "country": "us"
         }
     },
     {
-        "id": "83de652fa5bc382614bda27a1419f789",
-        "title": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
-        "description": "Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Information Technology (MeitY) informed the Lok Sabha on Wednesday.",
-        "content": "New Delhi [India], December 30 (ANI): Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks,... [2599 chars]",
-        "url": "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html",
-        "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
-        "publishedAt": "2026-12-30T09:44:14Z",
+        "id": "21cbc5ff76a56ce5043e5c84d0da8f27",
+        "title": "America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership",
+        "description": "The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests heavily on an island President Donald Trump has repeatedly described as belonging to China. Taiwan is now pushing back, warning Washington that its economic […]",
+        "content": "The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests h... [5202 chars]",
+        "url": "https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html",
+        "image": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/nvidia-chip-ownership-gpu-revenue-sharing-vera-rubin-200-chips-8222-83c53fa1-original.jpg",
+        "publishedAt": "2026-12-30T14:02:55Z",
         "lang": "en",
         "source": {
-            "id": "3bd4bd306c42647825fa42989624c036",
-            "name": "Livemint",
-            "url": "https://www.livemint.com",
+            "id": "188e9ebf53d05fc7ba360240a0b28154",
+            "name": "Natural News",
+            "url": "https://www.naturalnews.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "93848ea13fa8f70d65e07f6eb5ef1de7",
+        "title": "Gleb Tsipursky: Two December warnings for Pittsburgh, the AI city",
+        "description": "If any place in America ought to be ready for artificial intelligence, it is Carnegie Mellon University. On Dec. 18, the school was hit by what Stan Waddell, its chief information officer, called an “AI-assisted attack on its computing systems.” CMU restricted remote access to some services and said it",
+        "content": "If any place in America ought to be ready for artificial intelligence, it is Carnegie Mellon University. On Dec. 18, the school was hit by what Stan Waddell, its chief information officer, called an “AI-assisted attack on its computing systems.” CMU ... [4514 chars]",
+        "url": "https://triblive.com/opinion/gleb-tsipursky-two-december-warnings-for-pittsburgh-the-ai-city/",
+        "image": "https://assets-varnish.triblive.com/2026/12/10253952_web1_PTR-Carnegie-Mellon-University-banner.jpeg",
+        "publishedAt": "2026-12-30T14:00:00Z",
+        "lang": "en",
+        "source": {
+            "id": "b1fa63410571207862faad9daf9b4527",
+            "name": "Pittsburgh Tribune-Review",
+            "url": "https://triblive.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "d24ca26c2944b0bcd74169574a9449e8",
+        "title": "This one number explains fears of the AI boom going bust",
+        "description": "The artificial intelligence bet by the country’s leading firms is costing a fortune.",
+        "content": "One number helps explain the jitters on Wall Street and in Washington about the artificial intelligence boom: $4 trillion.\nThat sum could cover the U.S. military’s yearly budget four times over. It’s also how much leading technology companies have co... [10294 chars]",
+        "url": "https://www.washingtonpost.com/technology/2026/12/30/this-one-number-explains-fears-ai-boom-going-bust/",
+        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FMBYCN5QQCH4GPJF75NUJYX4H6Q.jpg&w=1200",
+        "publishedAt": "2026-12-30T14:00:00Z",
+        "lang": "en",
+        "source": {
+            "id": "f16dc396e088c7c707eabe9d7479e7a2",
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com",
+            "country": "us"
+        }
+    },
+    {
+        "id": "edd98ddbdd43128fe9bfbcb11c009f23",
+        "title": "France Facing Record Cyberattack Wave, These 6 European Countries Are Also Under Threat",
+        "description": "France is experiencing an alarming surge in cyberattacks, with Prime Minister Sébastien Lecornu highlighting the unprecedented scale and intensity of these threats, exacerbated by advancements in artificial intelligence. , Technology & Science, Times Now",
+        "content": "AI is giving hackers new ways to carry out cyberattacks faster.\nFrance is facing an unprecedented rise in cyberattacks. The country's Prime Minister has warned that the attacks are increasing in scale and intensity. The threat is also growing across ... [2205 chars]",
+        "url": "https://www.timesnownews.com/technology-science/france-facing-record-cyberattack-wave-these-6-european-countries-are-also-under-threat-article-156741707",
+        "image": "https://images.timesnownews.com/thumb/msid-156741751,thumbsize-2030652,width-1280,height-720,resizemode-75/156741751.jpg",
+        "publishedAt": "2026-12-30T13:48:53Z",
+        "lang": "en",
+        "source": {
+            "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+            "name": "Times Now",
+            "url": "https://www.timesnownews.com",
             "country": "in"
         }
     },
     {
-        "id": "26c3a61c46d4639a64fea1ac2832a9a2",
-        "title": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
-        "description": "Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Information Technology (MeitY) informed the Lok Sabha on Wednesday.",
-        "content": "Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Infor... [2664 chars]",
-        "url": "https://www.devdiscourse.com/article/business/4027015-govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity",
-        "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/30_12_2026_15_12_59_9030326.jpg&width=920&format=jpeg",
-        "publishedAt": "2026-12-30T09:43:03Z",
+        "id": "cd1307d29ff78dd9c12bfb5e0ac6c748",
+        "title": "India's external sector remains resilient, RBI sees BoP surplus in FY27 as FPI inflows rebound",
+        "description": "The RBI attributed the recovery to softer crude oil prices, moderation in the global artificial intelligence-led market rally and stability in the rupee.",
+        "content": "MUMBAI: India's external sector has strengthened despite persistent geopolitical tensions and global policy uncertainties, with a modest current account deficit, a sharp revival in foreign portfolio inflows and improving foreign direct investment (FD... [4152 chars]",
+        "url": "https://www.newindianexpress.com/business/2026/Dec/30/indias-external-sector-remains-resilient-rbi-sees-bop-surplus-in-fy27-as-fpi-inflows-rebound",
+        "image": "https://cf-images.assettype.com/TNIE%2Fimport%2F2021%2F4%2F28%2Foriginal%2FRBI_PTI123.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "publishedAt": "2026-12-30T13:04:15Z",
+        "lang": "en",
+        "source": {
+            "id": "448094ed3f9461bb87a99a218cdaecfe",
+            "name": "The New Indian Express",
+            "url": "https://www.newindianexpress.com",
+            "country": "in"
+        }
+    },
+    {
+        "id": "8681a2002a93ca15a90dd7bdc9043515",
+        "title": "Meta AI chief apologizes after using slur to describe humans",
+        "description": "The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI.",
+        "content": "The head of artificial intelligence at Meta apologized on Tuesday for remarks he made at a private event, in which he reportedly used a slur to disparage human intelligence in comparison to AI.\nIn a post on X, Meta’s chief AI officer Alexandr Wang sa... [3415 chars]",
+        "url": "https://www.cp24.com/news/world/2026/12/30/meta-ai-chief-apologizes-after-using-a-slur-to-describe-stupid-humans/",
+        "image": "https://www.cp24.com/resizer/v2/NY5NUP5EWVFBFNHQWBBOLYHCW4.JPG?smart=true&auth=e7671b14fca0767ca826a84fe96a855e5b3fa8772c5e8c48fd395bfc6122d32a&width=1200&height=630",
+        "publishedAt": "2026-12-30T13:01:58Z",
+        "lang": "en",
+        "source": {
+            "id": "85e5403407038478a5e7d8d100ff8e8f",
+            "name": "CP24 Toronto",
+            "url": "https://www.cp24.com",
+            "country": "ca"
+        }
+    },
+    {
+        "id": "8b744e47f30db2d8b721a3c0f8002e5c",
+        "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report",
+        "description": "The Reserve Bank of India (RBI) has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced Artificial Intelligence (AI) tools, according to a Reuters report.",
+        "content": "The Reserve Bank of India (RBI) has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced Artificial Intelligence (AI) tools, a... [3393 chars]",
+        "url": "https://www.devdiscourse.com/article/business/4027102-rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+        "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/30_12_2026_18_30_28_72204.png&width=920&format=jpeg",
+        "publishedAt": "2026-12-30T13:00:32Z",
         "lang": "en",
         "source": {
             "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
@@ -112,51 +144,19 @@
         }
     },
     {
-        "id": "f39c838365e47d61bebe36995cf5d15e",
-        "title": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
-        "description": "Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Information Technology (MeitY) informed the Lok Sabha on Wednesday.",
-        "content": "New Delhi [India], December 30 (ANI): Government departments can deploy indigenous artificial intelligence (AI) models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks,... [2775 chars]",
-        "url": "https://www.tribuneindia.com/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/",
-        "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTVkYjdjODkwLTA0MzUtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
-        "publishedAt": "2026-12-30T09:42:37Z",
+        "id": "53028eb29a351f272355e914845020cc",
+        "title": "Rogue agents, US-China race and Nvidia’s scandal",
+        "description": "Artificial intelligence made giant leaps in capability in 2026, with leading labs releasing ever more powerful models and new tools.",
+        "content": "By CHAN HO-HIM and DIDI TANG\nArtificial intelligence made giant leaps in capability in 2026, with leading labs releasing ever more powerful models and new tools, including widely popular AI agents.\nIt also was a year that revealed the technology’s mo... [6880 chars]",
+        "url": "https://www.dailycamera.com/2026/12/30/ai-turbulent-2026/",
+        "image": "https://www.dailycamera.com/wp-content/uploads/2026/12/Britain_Al_Cybersecurity_8_112.jpg?w=2000&h=1333",
+        "publishedAt": "2026-12-30T13:00:15Z",
         "lang": "en",
         "source": {
-            "id": "c5725557f39c24c8b029ee39900a8406",
-            "name": "The Tribune",
-            "url": "https://www.tribuneindia.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "d13792249e58d431fe6d538cf2e24764",
-        "title": "Govt restricts sensitive data uploads to unapproved AI platforms, allows indigenous models",
-        "description": "Govt restricts sensitive data uploads to unapproved AI platforms, allows indigenous models - Government departments can deploy indigenous artificial intelligence models developed under the IndiaAI Mission for drafting, summarising and translating official ... Get Latest News on Business only on lokmattimes.com",
-        "content": "Government departments can deploy indigenous artificial intelligence models developed under the IndiaAI Mission for drafting, summarising and translating official documents within secure government networks, the Ministry of Electronics and Informatio... [2795 chars]",
-        "url": "https://www.lokmattimes.com/business/govt-restricts-sensitive-data-uploads-to-unapproved-ai-platforms-allows-indigenous-models-a001-w01/",
-        "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261230093048_202612.jpg",
-        "publishedAt": "2026-12-30T09:39:18Z",
-        "lang": "en",
-        "source": {
-            "id": "f2ddccedc9e60d844e7a1045928cad48",
-            "name": "Lokmat Times",
-            "url": "https://www.lokmattimes.com",
-            "country": "in"
-        }
-    },
-    {
-        "id": "d5d156cbdcd911d677114274ac4e2225",
-        "title": "India's defence in 2026: From hardware to software, a new military reality",
-        "description": "As defence production and exports rose in 2026, military veterans called for greater investment in artificial intelligence, drones, research and digital warfare to prepare India for future conflicts",
-        "content": "The year started with the capture of Venezuelan leader Nicolas Maduro by American forces in January, before President Donald Trump ordered two further armed attacks – on Iran in February and Cuba on 28 December. In the first direct military action ag... [4654 chars]",
-        "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-defence-year-ender-2026-military-modernisation-defence-spending-technology-outlook-2027-126123000640_1.html",
-        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-03/01/thumb/fitandfill/1200X628/1772369146-5825.jpeg",
-        "publishedAt": "2026-12-30T09:35:51Z",
-        "lang": "en",
-        "source": {
-            "id": "44d394a4e765f82b49b452e4302a72b0",
-            "name": "Business Standard",
-            "url": "https://www.business-standard.com",
-            "country": "in"
+            "id": "d9acc08d8066fc3620da5e6b20b406ad",
+            "name": "Boulder Daily Camera",
+            "url": "https://www.dailycamera.com",
+            "country": "us"
         }
     }
 ]
